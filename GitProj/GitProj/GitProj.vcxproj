@@ -125,6 +125,10 @@
   <ItemGroup>
     <ClCompile Include="GitProj.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Vector3D.h" />
+    <ClInclude Include="VMath.h" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
